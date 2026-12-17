@@ -1,0 +1,8 @@
+{
+  "name": "neural-map-demo",
+  "version": "1.0.0",
+  "description": "A live simulation of an overnight AI studio, drawn as a map of living cells. Made-up sample data.",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "private": true
+}
