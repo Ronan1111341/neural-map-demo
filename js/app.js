@@ -1342,6 +1342,11 @@
       ${inc.phase === 'decoy' ? `<p class="sec-note">Sentinel feeds it ${esc(inc.decoy)} while the studio keeps working.</p>` : inc.phase === 'incoming' ? `<p class="sec-note">${esc(inc.what)}</p>` : ''}
       ${finds ? `<ul class="sec-finds">${finds}</ul>` : ''}`;
     if (box.dataset.h !== h) { box.innerHTML = h; box.dataset.h = h; }
+    // on wide screens, sit beside the models panel when its details are open so neither covers the other
+    const ai = $('#aiPanel');
+    const beside = W > 700 && ai && ai.offsetHeight > 200;
+    box.style.right = beside ? `${ai.offsetWidth + 24}px` : '';
+    box.style.top = beside ? `${ai.offsetTop}px` : '';
     box.hidden = false;
   }
 
