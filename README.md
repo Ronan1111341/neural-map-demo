@@ -10,7 +10,7 @@ The interface is meant to feel alive. Every area of the studio is a nucleus join
 
 This repository rebuilds that interface as an animated simulation, so you can watch a whole night run in a couple of minutes.
 
-<!-- screenshots: docs/map-overnight.jpg, docs/details-open.jpg, docs/morning-report.jpg -->
+![The neural map mid-night: an attack has been steered into the amber decoy cluster at the top left, and antibodies from the security nucleus are holding it](docs/security-attack.jpg)
 
 > This is a 2026 rebuild with made-up sample data: every project, folder, file, task and computer name is invented. The real system runs on my own machines.
 
